@@ -1,0 +1,191 @@
+@charset "UTF-8";
+.slider-container {
+  max-width: 77rem;
+  border-radius: 0.1rem;
+  width: 100%;
+  color: white;
+  font-size: 1.8rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+}
+.slider-container .slider-container__text {
+  display: flex;
+  justify-content: space-between;
+}
+.slider-container .slider-wrapper {
+  position: relative;
+  flex: 1;
+}
+.slider-container input[type=range] {
+  width: 100%;
+  height: 0.6rem;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+       appearance: none;
+  background: #ddd;
+  border-radius: 0.3rem;
+  border-color: #286690;
+  outline: none;
+}
+.slider-container input[type=range]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 2.4rem;
+  height: 2.4rem;
+  border-radius: 50%;
+  border-color: #286690;
+  background: #007bff;
+  cursor: pointer;
+  border: 0.3rem solid white;
+  box-shadow: 0 0.2rem 0.6rem rgba(0, 0, 0, 0.2);
+}
+.slider-container input[type=range]::-moz-range-thumb {
+  width: 2.4rem;
+  height: 2.4rem;
+  border-color: #286690;
+  border-radius: 50%;
+  background: #007bff;
+  cursor: pointer;
+  border: 0.3rem solid white;
+  box-shadow: 0 0.2rem 0.6rem rgba(0, 0, 0, 0.2);
+}
+
+.file-input-container {
+  max-width: 37rem;
+  height: 4.8rem;
+  width: 100%;
+}
+.file-input-container input {
+  display: none;
+}
+.file-input-container label {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  max-width: 100%;
+  height: 100%;
+  background-color: white;
+  width: 100%;
+  border-radius: 0.3rem;
+  border: 0.1rem solid #3E9CDC;
+  font-size: 1.5rem;
+  font-family: "Roboto", sans-serif;
+  text-transform: uppercase;
+  gap: 1rem;
+  cursor: pointer;
+  transition: 0.3s background-color;
+}
+.file-input-container label:hover {
+  background-color: #f5f5f5;
+}
+
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+.dropdown-btn {
+  padding: 1rem 1.2rem;
+  background-color: white;
+  color: #272733;
+  border: none;
+  border-radius: 0.3rem;
+  cursor: pointer;
+  font-size: 1.8rem;
+  width: 37rem;
+  height: 4.8rem;
+  text-align: left;
+  position: relative;
+  transition: rotate 0.3s ease;
+  font-weight: 400;
+  font-family: "Roboto", sans-serif;
+}
+@media (max-width: 1024px) {
+  .dropdown-btn {
+    width: 30rem;
+  }
+}
+.dropdown-btn:hover {
+  background-color: rgb(225, 225, 225);
+}
+.dropdown-btn::after {
+  content: "ᨆ";
+  font-size: 1.2rem;
+  position: absolute;
+  right: 1.2rem;
+  top: 50%;
+  transform: translateY(-50%);
+  transition: transform 0.3s ease;
+}
+.dropdown-content {
+  display: none;
+  position: absolute;
+  width: 100%;
+  left: 0;
+  background-color: #272733;
+  min-width: 20rem;
+  box-shadow: 0 0.8rem 1.6rem rgba(0, 0, 0, 0.2);
+  border-radius: 0 0 0.4rem 0.4rem;
+  border: 0.1rem solid #3D4050;
+  z-index: 1000;
+  overflow: hidden;
+}
+.dropdown-item {
+  display: block;
+  padding: 1rem 1.2rem;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  color: white;
+  font-size: 1.8rem;
+}
+.dropdown-item:last-child {
+  border-bottom: none;
+}
+.dropdown-item:hover {
+  color: #3E9CDC;
+}
+
+.dropdown.open .dropdown-content {
+  display: block;
+}
+.dropdown.open .dropdown-btn {
+  background-color: rgba(61, 64, 80, 0.8509803922);
+  color: white;
+  font-weight: 300;
+}
+.dropdown.open .dropdown-btn::after {
+  transform: translateY(-50%) rotate(180deg);
+}
+
+.input-group {
+  width: 37rem;
+  height: 4.8rem;
+  border-radius: 0.3rem;
+  background-color: white;
+}
+@media (max-width: 1024px) {
+  .input-group {
+    width: 30rem;
+  }
+}
+.input-group input {
+  width: 100%;
+  height: 100%;
+  padding: 1.2rem 1rem;
+  font-size: 1.8rem;
+  outline: none;
+  font-family: "Roboto", sans-serif;
+  border-radius: 0.3rem;
+  border: 0.2rem solid white;
+}
+.input-group input::-moz-placeholder {
+  color: #272733;
+}
+.input-group input::placeholder {
+  color: #272733;
+}
+.input-group input:active, .input-group input:focus {
+  border-color: #3E9CDC;
+  outline: none;
+}/*# sourceMappingURL=inputs.css.map */

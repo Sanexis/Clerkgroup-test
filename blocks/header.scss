@@ -1,0 +1,57 @@
+.header {
+    width: 100dvw;
+    height: 10rem;
+    background-color: #10101DE5;
+    position: fixed;
+    z-index: 100;
+    user-select: none;
+    font-family: "Roboto", sans-serif;
+
+    @media (max-width: 500px) {
+        height: 6rem;
+    }
+
+
+    .header__content {
+        display: flex;
+        height: 100%;
+        justify-content: space-between;
+        align-items: center;
+
+        .header__logo {
+            .header__logo-img {
+                width: 24.7rem;
+                height: 3.5rem;
+
+                @media (max-width: 500px) {
+                    width: 15.7rem;
+                }
+            }
+        }
+
+        .header__nav {
+            display: flex;
+            gap: 6rem;
+            color: white;
+            font-size: 1.3rem;
+            text-transform: uppercase;
+
+            @media (max-width: 1024px) {
+                gap: 2rem;
+            }
+
+            @media (max-width: 500px) {
+                display: none;
+            }
+
+            .header__nav-item {
+                transition: color 0.3s;
+
+                &:hover {
+                    cursor: pointer;
+                    color: #3E9CDC;
+                }
+            }
+        }
+    }
+}
